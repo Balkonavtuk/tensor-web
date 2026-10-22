@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Выберите удобную дату и время посещения студии красоты Pink Room.">
+    <title>Выбор даты и времени — Pink Room</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="page">
+    <div class="site">
+      <header class="site-header">
+        <div class="contact-strip">
+          <div class="container studio-details">
+            <div class="studio-details__intro">
+              <p class="studio-details__name">PINK ROOM</p>
+              <p class="studio-details__text">Студия красоты и заботы о себе</p>
+            </div>
+            <address class="studio-details__contacts">
+              <p class="studio-details__heading">Контакты</p>
+              <p class="studio-details__text">ул. Садовая, 15 · Москва</p>
+              <a class="studio-details__link" href="tel:+74951234567">+7 (495) 123-45-67</a>
+            </address>
+            <div class="studio-details__hours">
+              <p class="studio-details__heading">Режим работы</p>
+              <p class="studio-details__text">Пн–Пт 9:00–21:00</p>
+              <p class="studio-details__text">Сб–Вс 10:00–19:00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="container navigation">
+          <a class="brand" href="index.html" aria-label="Pink Room — главная">
+            <span class="brand__symbol" aria-hidden="true"></span>
+            <span class="brand__name">PINK ROOM</span>
+          </a>
+          <nav class="navigation__menu" aria-label="Навигация по студии">
+            <ul class="navigation__list">
+              <li class="navigation__item"><span class="navigation__text">Услуги</span></li>
+              <li class="navigation__item"><span class="navigation__text">Мастера</span></li>
+              <li class="navigation__item"><span class="navigation__text">Отзывы</span></li>
+              <li class="navigation__item"><a class="navigation__link" href="#contacts">Контакты</a></li>
+            </ul>
+          </nav>
+          <a class="button navigation__booking" href="#booking">Записаться</a>
+        </div>
+
+        <nav class="container booking-progress" aria-label="Этапы записи">
+          <ol class="booking-progress__list">
+            <li class="booking-progress__step booking-progress__step--done">
+              <span class="booking-progress__number">1</span>
+              <span class="booking-progress__label">Мастер</span>
+            </li>
+            <li class="booking-progress__step booking-progress__step--done">
+              <span class="booking-progress__number">2</span>
+              <span class="booking-progress__label">Услуга</span>
+            </li>
+            <li class="booking-progress__step booking-progress__step--current" aria-current="step">
+              <span class="booking-progress__number">3</span>
+              <span class="booking-progress__label">Время</span>
+            </li>
+            <li class="booking-progress__step">
+              <span class="booking-progress__number">4</span>
+              <span class="booking-progress__label">Контакты</span>
+            </li>
+            <li class="booking-progress__step">
+              <span class="booking-progress__number">5</span>
+              <span class="booking-progress__label">Готово</span>
+            </li>
+          </ol>
+        </nav>
+      </header>
+
+      <main class="booking" id="booking">
+        <div class="container">
+          <p class="booking__eyebrow">Шаг 3 из 5</p>
+          <h1 class="booking__title">Выберите дату и время</h1>
+          <p class="booking__description">Свободные слоты обновляются автоматически.</p>
+
+          <div class="booking__layout">
+            <section class="calendar" aria-labelledby="calendar-month">
+              <div class="calendar__header">
+                <h2 class="calendar__month" id="calendar-month">Октябрь 2026</h2>
+                <div class="calendar__controls">
+                  <button class="calendar__arrow" type="button" aria-label="Предыдущий месяц">
+                    <svg class="calendar__chevron" viewBox="0 0 16 16" aria-hidden="true"><path class="calendar__chevron-line" d="m10 4-4 4 4 4"/></svg>
+                  </button>
+                  <button class="calendar__arrow" type="button" aria-label="Следующий месяц">
+                    <svg class="calendar__chevron" viewBox="0 0 16 16" aria-hidden="true"><path class="calendar__chevron-line" d="m6 4 4 4-4 4"/></svg>
+                  </button>
+                </div>
+              </div>
+              <div class="calendar__weekdays" aria-hidden="true">
+                <span class="calendar__weekday">Пн</span>
+                <span class="calendar__weekday">Вт</span>
+                <span class="calendar__weekday">Ср</span>
+                <span class="calendar__weekday">Чт</span>
+                <span class="calendar__weekday">Пт</span>
+                <span class="calendar__weekday">Сб</span>
+                <span class="calendar__weekday">Вс</span>
+              </div>
+              <div class="calendar__days" id="calendar-days" role="group" aria-label="Выберите день">
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-09-28" value="2026-09-28" form="appointment-form"><label class="calendar__day calendar__day--outside" for="day-2026-09-28" aria-label="28 сентября 2026">28</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-09-29" value="2026-09-29" form="appointment-form"><label class="calendar__day calendar__day--outside" for="day-2026-09-29" aria-label="29 сентября 2026">29</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-09-30" value="2026-09-30" form="appointment-form"><label class="calendar__day calendar__day--outside" for="day-2026-09-30" aria-label="30 сентября 2026">30</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-01" value="2026-10-01" form="appointment-form"><label class="calendar__day" for="day-2026-10-01" aria-label="1 октября 2026">1</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-02" value="2026-10-02" form="appointment-form"><label class="calendar__day" for="day-2026-10-02" aria-label="2 октября 2026">2</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-03" value="2026-10-03" form="appointment-form"><label class="calendar__day" for="day-2026-10-03" aria-label="3 октября 2026">3</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-04" value="2026-10-04" form="appointment-form"><label class="calendar__day" for="day-2026-10-04" aria-label="4 октября 2026">4</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-05" value="2026-10-05" form="appointment-form"><label class="calendar__day" for="day-2026-10-05" aria-label="5 октября 2026">5</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-06" value="2026-10-06" form="appointment-form"><label class="calendar__day" for="day-2026-10-06" aria-label="6 октября 2026">6</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-07" value="2026-10-07" form="appointment-form"><label class="calendar__day" for="day-2026-10-07" aria-label="7 октября 2026">7</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-08" value="2026-10-08" form="appointment-form"><label class="calendar__day" for="day-2026-10-08" aria-label="8 октября 2026">8</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-09" value="2026-10-09" form="appointment-form"><label class="calendar__day" for="day-2026-10-09" aria-label="9 октября 2026">9</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-10" value="2026-10-10" form="appointment-form"><label class="calendar__day" for="day-2026-10-10" aria-label="10 октября 2026">10</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-11" value="2026-10-11" form="appointment-form"><label class="calendar__day" for="day-2026-10-11" aria-label="11 октября 2026">11</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-12" value="2026-10-12" form="appointment-form"><label class="calendar__day" for="day-2026-10-12" aria-label="12 октября 2026">12</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-13" value="2026-10-13" form="appointment-form"><label class="calendar__day" for="day-2026-10-13" aria-label="13 октября 2026">13</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-14" value="2026-10-14" form="appointment-form"><label class="calendar__day" for="day-2026-10-14" aria-label="14 октября 2026">14</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-15" value="2026-10-15" form="appointment-form"><label class="calendar__day" for="day-2026-10-15" aria-label="15 октября 2026">15</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-16" value="2026-10-16" form="appointment-form"><label class="calendar__day" for="day-2026-10-16" aria-label="16 октября 2026">16</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-17" value="2026-10-17" form="appointment-form" checked><label class="calendar__day" for="day-2026-10-17" aria-label="17 октября 2026">17</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-18" value="2026-10-18" form="appointment-form"><label class="calendar__day" for="day-2026-10-18" aria-label="18 октября 2026">18</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-19" value="2026-10-19" form="appointment-form"><label class="calendar__day" for="day-2026-10-19" aria-label="19 октября 2026">19</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-20" value="2026-10-20" form="appointment-form"><label class="calendar__day" for="day-2026-10-20" aria-label="20 октября 2026">20</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-21" value="2026-10-21" form="appointment-form"><label class="calendar__day" for="day-2026-10-21" aria-label="21 октября 2026">21</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-22" value="2026-10-22" form="appointment-form"><label class="calendar__day" for="day-2026-10-22" aria-label="22 октября 2026">22</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-23" value="2026-10-23" form="appointment-form"><label class="calendar__day" for="day-2026-10-23" aria-label="23 октября 2026">23</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-24" value="2026-10-24" form="appointment-form"><label class="calendar__day" for="day-2026-10-24" aria-label="24 октября 2026">24</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-25" value="2026-10-25" form="appointment-form"><label class="calendar__day" for="day-2026-10-25" aria-label="25 октября 2026">25</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-26" value="2026-10-26" form="appointment-form"><label class="calendar__day" for="day-2026-10-26" aria-label="26 октября 2026">26</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-27" value="2026-10-27" form="appointment-form"><label class="calendar__day" for="day-2026-10-27" aria-label="27 октября 2026">27</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-28" value="2026-10-28" form="appointment-form"><label class="calendar__day" for="day-2026-10-28" aria-label="28 октября 2026">28</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-29" value="2026-10-29" form="appointment-form"><label class="calendar__day" for="day-2026-10-29" aria-label="29 октября 2026">29</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-30" value="2026-10-30" form="appointment-form"><label class="calendar__day" for="day-2026-10-30" aria-label="30 октября 2026">30</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-10-31" value="2026-10-31" form="appointment-form"><label class="calendar__day" for="day-2026-10-31" aria-label="31 октября 2026">31</label></div>
+                <div class="calendar__cell"><input class="calendar__input" type="radio" name="date" id="day-2026-11-01" value="2026-11-01" form="appointment-form"><label class="calendar__day calendar__day--outside" for="day-2026-11-01" aria-label="1 ноября 2026">1</label></div>
+              </div>
+            </section>
+
+            <form class="availability" id="appointment-form">
+              <h2 class="availability__date" id="selected-date">Суббота, 17 октября</h2>
+              <fieldset class="time-picker">
+                <legend class="time-picker__legend">Доступное время</legend>
+                <div class="time-picker__options">
+                  <div class="time-picker__option">
+                    <input class="time-picker__input" type="radio" name="time" id="time-1000" value="10:00" required>
+                    <label class="time-picker__label" for="time-1000">10:00</label>
+                  </div>
+                  <div class="time-picker__option">
+                    <input class="time-picker__input" type="radio" name="time" id="time-1130" value="11:30">
+                    <label class="time-picker__label" for="time-1130">11:30</label>
+                  </div>
+                  <div class="time-picker__option">
+                    <input class="time-picker__input" type="radio" name="time" id="time-1300" value="13:00">
+                    <label class="time-picker__label" for="time-1300">13:00</label>
+                  </div>
+                  <div class="time-picker__option">
+                    <input class="time-picker__input" type="radio" name="time" id="time-1430" value="14:30" checked>
+                    <label class="time-picker__label" for="time-1430">14:30</label>
+                  </div>
+                  <div class="time-picker__option">
+                    <input class="time-picker__input" type="radio" name="time" id="time-1600" value="16:00" disabled>
+                    <label class="time-picker__label" for="time-1600" title="Это время уже занято">16:00<span class="visually-hidden"> — занято</span></label>
+                  </div>
+                  <div class="time-picker__option">
+                    <input class="time-picker__input" type="radio" name="time" id="time-1730" value="17:30">
+                    <label class="time-picker__label" for="time-1730">17:30</label>
+                  </div>
+                </div>
+              </fieldset>
+              <div class="availability__bottom">
+                <div class="selection">
+                  <p class="selection__title">Вы выбрали <span class="selection__time selection__time--1000">10:00</span><span class="selection__time selection__time--1130">11:30</span><span class="selection__time selection__time--1300">13:00</span><span class="selection__time selection__time--1430">14:30</span><span class="selection__time selection__time--1730">17:30</span></p>
+                  <p class="selection__service">Маникюр с покрытием · 1 ч 40 мин</p>
+                </div>
+                <button class="button availability__continue" type="button">Продолжить</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+
+      <footer class="site-footer" id="contacts">
+        <div class="container">
+          <div class="studio-details studio-details--footer">
+            <div class="studio-details__intro">
+              <p class="studio-details__name">PINK ROOM</p>
+              <p class="studio-details__text">Студия красоты и заботы о себе</p>
+            </div>
+            <address class="studio-details__contacts">
+              <p class="studio-details__heading">Контакты</p>
+              <p class="studio-details__text">ул. Садовая, 15 · Москва</p>
+              <a class="studio-details__link" href="tel:+74951234567">+7 (495) 123-45-67</a>
+            </address>
+            <div class="studio-details__hours">
+              <p class="studio-details__heading">Режим работы</p>
+              <p class="studio-details__text">Пн–Пт 9:00–21:00</p>
+              <p class="studio-details__text">Сб–Вс 10:00–19:00</p>
+            </div>
+          </div>
+          <div class="site-footer__bottom">
+            <small class="site-footer__copyright">© 2026 Pink Room</small>
+            <span class="site-footer__privacy">Политика конфиденциальности</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
+

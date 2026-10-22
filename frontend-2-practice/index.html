@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Выберите удобную дату и время посещения студии красоты Pink Room.">
+    <title>Выбор даты и времени — Pink Room</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="page">
+    <div class="site">
+      <header class="site-header">
+        <div class="contact-strip">
+          <div class="container studio-details">
+            <div class="studio-details__intro">
+              <p class="studio-details__name">PINK ROOM</p>
+              <p class="studio-details__text">Студия красоты и заботы о себе</p>
+            </div>
+            <address class="studio-details__contacts">
+              <p class="studio-details__heading">Контакты</p>
+              <p class="studio-details__text">ул. Садовая, 15 · Москва</p>
+              <a class="studio-details__link" href="tel:+74951234567">+7 (495) 123-45-67</a>
+            </address>
+            <div class="studio-details__hours">
+              <p class="studio-details__heading">Режим работы</p>
+              <p class="studio-details__text">Пн–Пт 9:00–21:00</p>
+              <p class="studio-details__text">Сб–Вс 10:00–19:00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="container navigation">
+          <a class="brand" href="index.html" aria-label="Pink Room — главная">
+            <span class="brand__symbol" aria-hidden="true"></span>
+            <span class="brand__name">PINK ROOM</span>
+          </a>
+          <nav class="navigation__menu" aria-label="Навигация по студии">
+            <ul class="navigation__list">
+              <li class="navigation__item"><span class="navigation__text">Услуги</span></li>
+              <li class="navigation__item"><span class="navigation__text">Мастера</span></li>
+              <li class="navigation__item"><span class="navigation__text">Отзывы</span></li>
+              <li class="navigation__item"><a class="navigation__link" href="#contacts">Контакты</a></li>
+            </ul>
+          </nav>
+          <a class="button navigation__booking" href="#booking">Записаться</a>
+        </div>
+
+        <nav class="container booking-progress" aria-label="Этапы записи">
+          <ol class="booking-progress__list">
+            <li class="booking-progress__step booking-progress__step--done">
+              <span class="booking-progress__number">1</span>
+              <span class="booking-progress__label">Мастер</span>
+            </li>
+            <li class="booking-progress__step booking-progress__step--done">
+              <span class="booking-progress__number">2</span>
+              <span class="booking-progress__label">Услуга</span>
+            </li>
+            <li class="booking-progress__step booking-progress__step--current" aria-current="step">
+              <span class="booking-progress__number">3</span>
+              <span class="booking-progress__label">Время</span>
+            </li>
+            <li class="booking-progress__step">
+              <span class="booking-progress__number">4</span>
+              <span class="booking-progress__label">Контакты</span>
+            </li>
+            <li class="booking-progress__step">
+              <span class="booking-progress__number">5</span>
+              <span class="booking-progress__label">Готово</span>
+            </li>
+          </ol>
+        </nav>
+      </header>
+
+      <noscript class="booking__no-script">Для выбора даты и времени включите JavaScript в браузере.</noscript>
+      <main class="booking" id="booking">
+        <div class="container">
+          <p class="booking__eyebrow">Шаг 3 из 5</p>
+          <h1 class="booking__title">Выберите дату и время</h1>
+          <p class="booking__description">Свободные слоты обновляются автоматически.</p>
+
+          <div class="booking__layout">
+            <section class="calendar" aria-labelledby="calendar-month">
+              <div class="calendar__header">
+                <h2 class="calendar__month" id="calendar-month" aria-live="polite">Календарь</h2>
+                <div class="calendar__controls">
+                  <button class="calendar__arrow" type="button" id="previous-month" aria-label="Предыдущий месяц">
+                    <svg class="calendar__chevron" viewBox="0 0 16 16" aria-hidden="true"><path class="calendar__chevron-line" d="m10 4-4 4 4 4"/></svg>
+                  </button>
+                  <button class="calendar__arrow" type="button" id="next-month" aria-label="Следующий месяц">
+                    <svg class="calendar__chevron" viewBox="0 0 16 16" aria-hidden="true"><path class="calendar__chevron-line" d="m6 4 4 4-4 4"/></svg>
+                  </button>
+                </div>
+              </div>
+              <div class="calendar__weekdays" aria-hidden="true">
+                <span class="calendar__weekday">Пн</span>
+                <span class="calendar__weekday">Вт</span>
+                <span class="calendar__weekday">Ср</span>
+                <span class="calendar__weekday">Чт</span>
+                <span class="calendar__weekday">Пт</span>
+                <span class="calendar__weekday">Сб</span>
+                <span class="calendar__weekday">Вс</span>
+              </div>
+              <div class="calendar__days" id="calendar-days" role="group" aria-label="Выберите день">
+              </div>
+            </section>
+
+            <form class="availability" id="appointment-form">
+              <h2 class="availability__date" id="selected-date">Выберите дату</h2>
+              <fieldset class="time-picker">
+                <legend class="time-picker__legend">Доступное время</legend>
+                <div class="time-picker__options" id="time-slots">
+                </div>
+              </fieldset>
+              <div class="availability__bottom">
+                <div class="selection" role="status" aria-live="polite" aria-atomic="true">
+                  <p class="selection__title" id="selection-summary">Выберите дату и время</p>
+                  <p class="selection__service">Маникюр с покрытием · 1 ч 40 мин</p>
+                </div>
+                <button class="button availability__continue" id="continue-button" type="submit" disabled>Продолжить</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+
+      <footer class="site-footer" id="contacts">
+        <div class="container">
+          <div class="studio-details studio-details--footer">
+            <div class="studio-details__intro">
+              <p class="studio-details__name">PINK ROOM</p>
+              <p class="studio-details__text">Студия красоты и заботы о себе</p>
+            </div>
+            <address class="studio-details__contacts">
+              <p class="studio-details__heading">Контакты</p>
+              <p class="studio-details__text">ул. Садовая, 15 · Москва</p>
+              <a class="studio-details__link" href="tel:+74951234567">+7 (495) 123-45-67</a>
+            </address>
+            <div class="studio-details__hours">
+              <p class="studio-details__heading">Режим работы</p>
+              <p class="studio-details__text">Пн–Пт 9:00–21:00</p>
+              <p class="studio-details__text">Сб–Вс 10:00–19:00</p>
+            </div>
+          </div>
+          <div class="site-footer__bottom">
+            <small class="site-footer__copyright">© 2026 Pink Room</small>
+            <span class="site-footer__privacy">Политика конфиденциальности</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <dialog class="appointment-dialog" id="appointment-dialog" aria-labelledby="dialog-heading">
+      <h2 class="appointment-dialog__heading" id="dialog-heading">Выбранное время</h2>
+      <p class="appointment-dialog__details" id="dialog-details"></p>
+      <p class="appointment-dialog__service">Маникюр с покрытием · 1 ч 40 мин</p>
+      <form class="appointment-dialog__actions" method="dialog">
+        <button class="button" type="submit">Вернуться к выбору</button>
+      </form>
+    </dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+

@@ -1,0 +1,60 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.13.0
+2 info using node@v24.16.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\tenzor_sanya\frontend-3-practice\.npmrc
+5 silly config load:file:C:\Users\super\.npmrc
+6 silly config load:file:C:\Users\super\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--no-audit" "--no-fund" "--cache" "D:\\tenzor_sanya\\.npm-cache" "--fetch-retries" "0" "--fetch-timeout" "20000"
+9 verbose logfile logs-max:10 dir:D:\tenzor_sanya\.npm-cache\_logs\2026-10-17T21_14_59_020Z-
+10 verbose logfile D:\tenzor_sanya\.npm-cache\_logs\2026-10-17T21_14_59_020Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 http fetch GET https://registry.npmjs.org/npm attempt 1 failed with ENOTFOUND
+14 silly idealTree buildDeps
+15 silly fetch manifest react@^19.0.0
+16 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+17 http fetch GET https://registry.npmjs.org/react attempt 1 failed with ENOTFOUND
+18 silly fetch manifest react-dom@^19.0.0
+19 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+20 http fetch GET https://registry.npmjs.org/react-dom attempt 1 failed with ENOTFOUND
+21 silly fetch manifest @vitejs/plugin-react@^5.0.0
+22 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fplugin-react cache-miss
+23 http fetch GET https://registry.npmjs.org/@vitejs%2fplugin-react attempt 1 failed with ENOTFOUND
+24 silly fetch manifest jsdom@^27.0.0
+25 silly packumentCache full:https://registry.npmjs.org/jsdom cache-miss
+26 http fetch GET https://registry.npmjs.org/jsdom attempt 1 failed with ENOTFOUND
+27 silly fetch manifest vite@^7.0.0
+28 silly packumentCache full:https://registry.npmjs.org/vite cache-miss
+29 http fetch GET https://registry.npmjs.org/vite attempt 1 failed with ENOTFOUND
+30 silly placeDep ROOT @vitejs/plugin-react@ OK for: pink-room-react-practice@1.0.0 want: ^5.0.0
+31 silly placeDep ROOT jsdom@ OK for: pink-room-react-practice@1.0.0 want: ^27.0.0
+32 silly placeDep ROOT react@ OK for: pink-room-react-practice@1.0.0 want: ^19.0.0
+33 silly placeDep ROOT react-dom@ OK for: pink-room-react-practice@1.0.0 want: ^19.0.0
+34 silly placeDep ROOT vite@ OK for: pink-room-react-practice@1.0.0 want: ^7.0.0
+35 verbose type system
+36 verbose stack FetchError: request to https://registry.npmjs.org/@vitejs%2fplugin-react failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+36 verbose stack     at ClientRequest.<anonymous> (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+36 verbose stack     at ClientRequest.emit (node:events:509:28)
+36 verbose stack     at emitErrorEvent (node:_http_client:109:11)
+36 verbose stack     at _destroy (node:_http_client:993:9)
+36 verbose stack     at onSocketNT (node:_http_client:1014:5)
+36 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+37 error code ENOTFOUND
+38 error syscall getaddrinfo
+39 error errno ENOTFOUND
+40 error network request to https://registry.npmjs.org/@vitejs%2fplugin-react failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+41 error network This is a problem related to network connectivity.
+41 error network In most cases you are behind a proxy or have bad network settings.
+41 error network
+41 error network If you are behind a proxy, please make sure that the 'proxy' config is set properly.  See: 'npm help config'
+42 silly unfinished npm timer reify 1792271701498
+43 silly unfinished npm timer reify:loadTrees 1792271701501
+44 verbose cwd D:\tenzor_sanya\frontend-3-practice
+45 verbose os Windows_NT 10.0.26200
+46 verbose node v24.16.0
+47 verbose npm  v11.13.0
+48 verbose exit 1
+49 verbose code 1
+50 error A complete log of this run can be found in: D:\tenzor_sanya\.npm-cache\_logs\2026-10-17T21_14_59_020Z-debug-0.log
